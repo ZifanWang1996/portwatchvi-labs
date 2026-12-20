@@ -1,0 +1,29 @@
+[
+  {
+    "issue": "hitch",
+    "gpu": "RTX 5060 8 GB",
+    "build": "0.7.7",
+    "settings": "1080p · DLSS Balanced · FG off · 30 FPS cap",
+    "observation": "Hitches after pipeline preparation",
+    "source": "https://github.com/skuza-oss/vodka/issues/3803",
+    "evidence": "historical player report"
+  },
+  {
+    "issue": "image",
+    "gpu": "RTX 4060 8 GB",
+    "build": "0.7.5 vs 0.7.3",
+    "settings": "1080p · DLSS Performance · RT on · FG 2x configured",
+    "observation": "Ground streaks on the same save",
+    "source": "https://github.com/skuza-oss/vodka/issues/3144",
+    "evidence": "historical player report"
+  },
+  {
+    "issue": "image",
+    "gpu": "RTX 4090 24 GB",
+    "build": "0.6.3",
+    "settings": "5120×2160 · DLSS Balanced · FG 2x",
+    "observation": "Offset pause-map cursor",
+    "source": "https://github.com/skuza-oss/vodka/issues/884",
+    "evidence": "historical player report"
+  }
+]
