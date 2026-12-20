@@ -1,0 +1,31 @@
+name: "Mod submission"
+description: "Author, original project URL, license and requirements"
+title: "[mod] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. No personal data, raw logs, binaries or game files."
+  - type: input
+    id: setup
+    attributes:
+      label: Build or project version, OS and GPU
+      description: Use unknown for fields you cannot verify.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Author, original project URL, license and requirements"
+      description: Include steps, expected and actual results. Mark a secondhand observation as such.
+    validations:
+      required: true
+  - type: textarea
+    id: conditions
+    attributes:
+      label: Resolution, ray tracing, upscaler, frame generation and supporting public source
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Optional credit
+      options:
+        - label: Credit my GitHub handle on PortWatch VI if accepted.
