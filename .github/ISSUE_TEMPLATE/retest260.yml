@@ -1,0 +1,60 @@
+name: Two-pass mod retest
+description: Compare the same checkpoint before and after one change.
+title: "[Retest] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Public report. Use a test you performed yourself. Leave out keys, usernames, local paths, full logs and game files.
+        For a short anonymous check, use [PortWatch VI Mods](https://portwatchvi.com/mods?utm_source=github&utm_medium=referral&utm_campaign=mod260#radar258).
+  - type: input
+    id: project
+    attributes:
+      label: Mod and exact version
+      placeholder: SixM 0.2.44
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Host build, OS, loader and GPU
+    validations:
+      required: true
+  - type: textarea
+    id: checkpoint
+    attributes:
+      label: Checkpoint and expected result
+      description: For multiplayer include both players’ roles and what each should see after reconnecting.
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Pass A — baseline
+      description: Include the last step that worked and the first thing that failed.
+    validations:
+      required: true
+  - type: input
+    id: delta
+    attributes:
+      label: One change between passes
+    validations:
+      required: true
+  - type: textarea
+    id: repeat
+    attributes:
+      label: Pass B — same checkpoint
+      description: Describe what changed and whether repeating the test gives the same result.
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome on pass B
+      options:
+        - Worked
+        - Partly worked
+        - Failed
+        - Could not reach checkpoint
+    validations:
+      required: true
