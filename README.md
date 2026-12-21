@@ -17,3 +17,18 @@ A public notebook for [PortWatch VI](https://portwatchvi.com/lab). Can another p
 One report is one observation. We group duplicates, check reproducible steps and sources, and separate runs with different settings. Independent repeats should link the first issue and state what changed. Editors can publish a de-identified summary after review. A report does not automatically earn a ranking or certify compatibility. Public credit is opt-in.
 
 Independent community research. Code is MIT licensed. Reports remain with their authors.
+
+## Find a test, check a conflict, compare a drive
+
+Keep [lab.py](lab.py) and [frames.py](frames.py) together. Python 3.9+, no extra packages.
+
+```sh
+python3 lab.py lookup "RTX 5060"
+python3 lab.py lookup "4 Players Co-op"
+python3 lab.py mods first.txt second.txt
+python3 lab.py compare before.txt after.txt
+```
+
+Lookup downloads the [public catalog](https://portwatchvi.com/crew/catalog) and searches locally. Save it as catalog.json and add `--catalog catalog.json` for offline use. A missing result means the catalog has no match. For mods, list one relative file path per line from the same game folder. Matching paths flag possible overwrites. Test loader and version requirements separately. Compare accepts one positive frame time in milliseconds per line. Both file checks stay local.
+
+[Pick a retest](https://portwatchvi.com/lab?utm_source=github&utm_medium=referral&utm_campaign=lab_cli#retest236) or [check frame times in your browser](https://portwatchvi.com/tools/fix-finder?issue=hitch&utm_source=github&utm_medium=referral). Include the exact version and route when you report a result.
